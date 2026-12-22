@@ -22,7 +22,7 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · JavaScript · Python · CSS</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Full-stack & GenAI engineer · React · Node.js · Python · LangGraph</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>4 repositories · 0 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>18 contributions · 6 active days</p></td>
 </tr>
@@ -75,22 +75,31 @@
 </tr>
 </table>
 
-<h2>Technical toolkit</h2>
+<h2>Tech Stack</h2>
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=aditya16-code&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F192624456%3Fv%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=aditya16-code&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F192624456%3Fv%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Aditya Agarwal technology stack" />
-</picture>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
 </p>
 
 <table width="100%">
 <tr>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>82% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>7% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>6% of public code</sub></td>
-<td width="20%" align="center"><strong>EJS</strong><br /><sub>5% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>0% of public code</sub></td>
+<td width="50%" valign="top"><h3>Frontend</h3><p>React · Redux Toolkit · JavaScript · HTML5 · CSS3 · Tailwind CSS · Shadcn UI · Bootstrap · EJS · Vite · Axios</p></td>
+<td width="50%" valign="top"><h3>Backend</h3><p>Node.js · Express · Flask · REST APIs · Passport.js · JWT Auth</p></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><h3>Database</h3><p>MongoDB · Mongoose</p></td>
+<td width="50%" valign="top"><h3>AI / ML &amp; GenAI</h3><p>Python · LangChain · LangGraph · Model Context Protocol (MCP) · sentence-transformers · scikit-learn · pandas · NumPy · Streamlit</p></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><h3>Tools</h3><p>Git · GitHub · VS Code</p></td>
+<td width="50%" valign="top"><h3>Services &amp; APIs</h3><p>Cloudinary · Mapbox · Razorpay</p></td>
 </tr>
 </table>
 
